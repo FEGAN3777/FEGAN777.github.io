@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine Mutiara Cantik ❤️</title>
+</head>
+
+<body style="text-align:center; font-family:Arial; background:#ffb6d9;">
+
+<h1>Happy Valentine Mutiara Cantik 💖</h1>
+<p>Klik di mana saja untuk memutar musik 🎵</p>
+
+<audio id="bgMusic" loop>
+    <source src="die-with-a-smile.mp3" type="audio/mpeg">
+    Browser kamu tidak mendukung audio.
+</audio>
+
+<script>
+const music = document.getElementById("bgMusic");
+music.volume = 0.2;
+
+document.addEventListener("click", function() {
+    music.play();
+});
+</script>
+
+</body>
+</html>
